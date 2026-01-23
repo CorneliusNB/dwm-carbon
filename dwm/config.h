@@ -27,6 +27,7 @@ static const char *fonts[]          = {
     "Font Awesome 6 Free:style=Solid:size=10", 
     "Font Awesome 6 Brands:style=Regular:size=10" 
 };
+
 static const char dmenufont[]       = "Hermit:size=10";
 
 /* CARBONFOX COLORSCHEME */
@@ -74,7 +75,7 @@ static const Layout layouts[] = {
 };
 
 /* key definitions */
-#define MODKEY Mod1Mask
+#define MODKEY Mod4Mask
 #define TAGKEYS(KEY,TAG) \
 	{ MODKEY,                       KEY,      view,           {.ui = 1 << TAG} }, \
 	{ MODKEY|ControlMask,           KEY,      toggleview,     {.ui = 1 << TAG} }, \
